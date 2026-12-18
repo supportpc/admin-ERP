@@ -1,0 +1,32 @@
+# Copy this file to  .env.local  and fill it in.
+
+# ---------- App ----------
+# false = real MySQL database (full stack)  ·  true = demo data in the browser only
+NEXT_PUBLIC_USE_MOCK=false
+# Leave empty: the API is inside this app (/api/...)
+NEXT_PUBLIC_API_URL=
+
+# ---------- Security ----------
+JWT_SECRET=chdwdasdadasdadbdagdadbabdadbdbjbdjdbdsajdbsbddjdbdbdbdabdjdbdb
+JWT_EXPIRES_IN=7d
+
+# ---------- MySQL ----------
+DB_HOST=localhost
+DB_PORT=3306
+DB_USER=root
+DB_PASSWORD=root
+DB_NAME=a1
+
+# ---------- Gmail SMTP (send) – use a Google "App password" ----------
+SMTP_HOST=smtp.gmail.com
+SMTP_PORT=465
+SMTP_SECURE=true
+SMTP_USER=
+SMTP_PASS=
+MAIL_FROM_NAME=Nexus ERP
+
+# ---------- Gmail IMAP (inbox sync) – empty = reuse SMTP_USER / SMTP_PASS ----------
+IMAP_HOST=imap.gmail.com
+IMAP_PORT=993
+IMAP_USER=
+IMAP_PASS=
